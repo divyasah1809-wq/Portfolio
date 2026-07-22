@@ -1,6 +1,4 @@
-/*=========================
-    LOADER
-=========================*/
+/*LOADER*/
 
 window.addEventListener("load", () => {
 
@@ -15,9 +13,7 @@ window.addEventListener("load", () => {
 });
 
 
-/*=========================
-    TYPING EFFECT
-=========================*/
+/*TYPING EFFECT*/
 
 const text = [
     "Python Developer",
@@ -64,9 +60,7 @@ let letter = "";
 })();
 
 
-/*=========================
-    SCROLL PROGRESS BAR
-=========================*/
+/* SCROLL PROGRESS BAR*/
 
 window.addEventListener("scroll",()=>{
 
@@ -81,9 +75,7 @@ window.addEventListener("scroll",()=>{
 });
 
 
-/*=========================
-    BACK TO TOP
-=========================*/
+/* BACK TO TOP*/
 
 const topBtn = document.getElementById("topBtn");
 
@@ -114,9 +106,7 @@ topBtn.onclick=()=>{
 }
 
 
-/*=========================
-    DARK / LIGHT MODE
-=========================*/
+/* DARK / LIGHT MODE*/
 
 const themeBtn = document.querySelector(".theme-toggle");
 
@@ -145,9 +135,7 @@ themeBtn.onclick=()=>{
 }
 
 
-/*=========================
-    COUNTER ANIMATION
-=========================*/
+/*COUNTER ANIMATION*/
 
 const counters=document.querySelectorAll(".counter");
 
@@ -184,9 +172,7 @@ counters.forEach(counter=>{
 });
 
 
-/*=========================
-    REVEAL ANIMATION
-=========================*/
+/* REVEAL ANIMATION*/
 
 const reveals=document.querySelectorAll(".section");
 
@@ -213,9 +199,7 @@ function reveal(){
 reveal();
 
 
-/*=========================
-    ACTIVE NAVBAR
-=========================*/
+/*ACTIVE NAVBAR*/
 
 const sections=document.querySelectorAll("section");
 
@@ -252,9 +236,7 @@ window.addEventListener("scroll",()=>{
 });
 
 
-/*=========================
-    CONTACT FORM
-=========================*/
+/*CONTACT FORM*/
 
 const form=document.querySelector(".contact-form");
 
